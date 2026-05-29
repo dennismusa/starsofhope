@@ -1,10 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
-import Home from "./components/home";
+import Home from "./components/Home";
 import Gallery from "./components/Gallery";
-import About from "./components/about";
-import Admissions from "./components/admissions";
+import About from "./components/About";
+import Admissions from "./components/Admissions";
 import Contacts from "./components/Contacts";
 import Testimonials from "./components/Testimonials";
 
